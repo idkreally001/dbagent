@@ -1,0 +1,14 @@
+{
+  "employees": {
+    "label": "Çalışanlar",
+    "fields": ["id", "name", "department", "salary", "hire_date"],
+    "chart_label_field": "name",
+    "chart_value_field": "salary"
+  },
+  "orders": {
+    "label": "Siparişler",
+    "fields": ["id", "customer_name", "total", "status", "created_at"],
+    "chart_label_field": "customer_name",
+    "chart_value_field": "total"
+  }
+}
